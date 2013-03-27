@@ -6,4 +6,6 @@ There are a few useful pages!
 
 [HowToContribute](wiki/HowToContribute) lists the (simple!) process required to contribute to this project.
 
+[BranchPolicy](wiki/BranchPolicy) covers why branches will be cut and how any optional branch backporting may be done.
+
 More pages will appear as more documentation is written.
