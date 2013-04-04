@@ -8,4 +8,6 @@ There are a few useful pages!
 
 [BranchPolicy](wiki/BranchPolicy) covers why branches will be cut and how any optional branch backporting may be done.
 
+[VersionPolicy](wiki/VersionPolicy) covers the firmware versioning policy.
+
 More pages will appear as more documentation is written.
