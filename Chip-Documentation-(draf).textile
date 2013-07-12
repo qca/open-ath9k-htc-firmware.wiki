@@ -1,3 +1,5 @@
+"original version":https://docs.google.com/document/d/1pg27qHGx-2hsx9tGCwj0l9EtJZU-viquaOKC02WRt6Y/edit#
+
 usb packet format
 htc - host target communications
 wmi - Wireless Module Interface Service Implementation
