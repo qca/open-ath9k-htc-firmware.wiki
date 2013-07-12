@@ -39,7 +39,7 @@
 # 0xBE ZM_EP3_BYTE_COUNT_LOW_OFFSET
 # 0xAF ZM_EP4_BYTE_COUNT_HIGH_OFFSET
     BIT4 - 1 - reset fifo; 0 - disable reset?
-    comments: probably compatible with 
+    comments: probably compatible with ZM_EP3_BYTE_COUNT_HIGH_OFFSET
 # 0xBF ZM_EP4_BYTE_COUNT_LOW_OFFSET
     size of data in fifo buffer
 
