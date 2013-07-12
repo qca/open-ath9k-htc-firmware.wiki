@@ -8,6 +8,7 @@
 * BIT2 - 1 = enable global Int
 * BIT1
 * BIT0 - 1 = set Remote Wake Up;
+
 # 0x01 ZM_DEVICE_ADDRESS_OFFSET
 # 0x02 ZM_TEST_OFFSET
 # 0x08 ZM_PHY_TEST_SELECT_OFFSET
