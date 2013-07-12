@@ -32,6 +32,8 @@
 * BIT0
 
 # 0x0A ZM_VDR_SPECIFIC_MODE_OFFSET
+
+# 0x0B ZM_CX_CONFIG_STATUS_OFFSET
 * BIT7
 * BIT6 - EP0 tx stall
 * BIT5 - indicator that frame was transmitted.
@@ -41,7 +43,6 @@
 * BIT1 - 
 * BIT0 - set CX_DONE to indicate the transmistion of control frame
 
-# 0x0B ZM_CX_CONFIG_STATUS_OFFSET
 # 0x0C ZM_EP0_DATA1_OFFSET
 # 0x0D ZM_EP0_DATA2_OFFSET
 # 0x0C ZM_EP0_DATA_OFFSET
