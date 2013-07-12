@@ -1,5 +1,4 @@
 # 0x00 ZM_MAIN_CTRL_OFFSET
-* BIT8
 * BIT7
 * BIT6 - 1 = HighSpeed is set (read only?)
 * BIT5
@@ -10,6 +9,15 @@
 * BIT0 - 1 = set Remote Wake Up;
 
 # 0x01 ZM_DEVICE_ADDRESS_OFFSET
+* BIT7 - usb config? (r/w)
+* BIT6
+* BIT5
+* BIT4
+* BIT3
+* BIT2
+* BIT1
+* BIT0
+
 # 0x02 ZM_TEST_OFFSET
 # 0x08 ZM_PHY_TEST_SELECT_OFFSET
 # 0x0A ZM_VDR_SPECIFIC_MODE_OFFSET
