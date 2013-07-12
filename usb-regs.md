@@ -1,4 +1,7 @@
 # 0x00 ZM_MAIN_CTRL_OFFSET
+BIT6 - 1 = HighSpeed Set
+BIT2 - 1 = enable global Int;
+BIT0 - 1 = Remote Wake Up set;
 # 0x01 ZM_DEVICE_ADDRESS_OFFSET
 # 0x02 ZM_TEST_OFFSET
 # 0x08 ZM_PHY_TEST_SELECT_OFFSET
