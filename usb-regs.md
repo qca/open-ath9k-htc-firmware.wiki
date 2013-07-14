@@ -21,7 +21,7 @@ According to the FW source, looks like USB block is [FUSB200](http://www.faraday
 * BIT0
 
 # 0x02 ZM_TEST_OFFSET
-* BIT0 - 1 ?? used on usb 2.0 init
+* BIT0 - 1 ?? set on usb 2.0 init
 
 # 0x08 ZM_PHY_TEST_SELECT_OFFSET
 * BIT7
@@ -56,8 +56,6 @@ DM(D-) DP(D+) Description
 * BIT1 - 
 * BIT0 - set CX_DONE to indicate the transmistion of control frame
 
-# 0x0C ZM_EP0_DATA1_OFFSET
-# 0x0D ZM_EP0_DATA2_OFFSET
 # 0x0C ZM_EP0_DATA_OFFSET
 * Write 32bit data to fifo
 
