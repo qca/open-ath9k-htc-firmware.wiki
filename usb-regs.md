@@ -31,6 +31,15 @@
 * BIT1 - TEST_J
 * BIT0
 
+    According to FUSB200 doc:
+    DM(D-) DP(D+) Description
+    0      0      0: SE0
+    0      1      1: 'J' State
+    1      0      2: 'K' State
+    1      1      3: SE1
+
+
+
 # 0x0A ZM_VDR_SPECIFIC_MODE_OFFSET
 
 # 0x0B ZM_CX_CONFIG_STATUS_OFFSET
