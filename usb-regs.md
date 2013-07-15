@@ -99,7 +99,7 @@ USB IN FIFO
 * BIT3 - group INTR 3
 * BIT2 - group INTR 2
 * BIT1 - group INTR 1
-* BIT0 - group INTR 0
+* BIT0 - group INTR 0  
 These bits indicate if fallowing groups got some interrupt.
 
 # 0x21 ZM_INTR_SOURCE_0_OFFSET
