@@ -1,4 +1,10 @@
 ## AR9271
+* SOC with USB client interface
+* Arch: RISC - Tensilica core (Xtensa?)
+* PCIe host
+* RAM: 256 KB
+* usb intreface based on FUSB200?
+
 TODO images need to be linked from local repo  
 ![AR9271 pins](https://github.com/olerem/open-ath9k-htc-firmware/blob/next/docs/atheros_ar9271.png)
 
@@ -10,6 +16,12 @@ TODO images need to be linked from local repo
 * 49 - GPIO8 and UART Tx (baudrate 19200)
 
 ## AR7010
+* SOC with USB client interface
+* Arch: RISC - Tensilica core (Xtensa?)
+* PCIe host
+* RAM: 256 KB 
+* usb intreface based on FUSB200?
+
 ![AR7010 pins](https://github.com/olerem/open-ath9k-htc-firmware/blob/next/docs/atheros_ar7010.png)
 
 * 22 - JTAG TCK
