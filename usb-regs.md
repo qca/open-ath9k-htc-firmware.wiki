@@ -139,8 +139,9 @@ these endpoints are handled by DMA
 * BIT0
 
 # 0x2F mUsbEPMap EP0
-
 code use: ZM_FUSB_BASE+0x30+(EPn-1)  
+(0x0F | size? start block?) = OUT
+(0xF0 | size? start block?) = IN
 
 # 0x30 mUsbEPMap EP1
 # 0x31 mUsbEPMap EP2
