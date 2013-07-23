@@ -188,10 +188,10 @@ For example EP0 = +0x00; EP1 = +0x02; or offset+(EPn << 1). In these address spa
 * BIT0 - BIT3: assigned EP number.
 
 Current layout:
-* 0x80 0x01                                                                     
-* 0x81 0x01                                                                     
-* 0x82 0x12                                                                     
-* 0x83 0x12                                                                     
+* 0x80 0x01 - EP1 OUT                                                                 
+* 0x81 0x01 - EP1 OUT                                                                    
+* 0x82 0x12 - EP2 IN                                                                    
+* 0x83 0x12 - EP2 IN                                                                    
 * 0x84 0x05                                                                     
 * 0x85 0x05                                                                     
 * 0x86 0x06                                                                     
