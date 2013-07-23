@@ -146,22 +146,22 @@ code use: ZM_FUSB_BASE+0x30+(EPn-1)
 for FIFOn see mUsbFIFOMap registers.
 
 Current configuration:
-# 0x2f 0x00                                                                     
-# 0x30 0x0f                                                                     
-# 0x31 0xf2                                                                     
-# 0x32 0xfe                                                                     
-# 0x33 0xff                                                                     
-# 0x34 0x4f                                                                     
-# 0x35 0x6f                                                                     
-# 0x36 0x00                                                                     
-# 0x37 0x00                                                                     
-# 0x38 0x00                                                                     
-# 0x39 0x00                                                                     
-# 0x3a 0x00                                                                     
-# 0x3b 0x00                                                                     
-# 0x3c 0x00                                                                     
-# 0x3d 0x00                                                                     
-# 0x3e 0x00 
+* 0x2f 0x00                                                                    
+* 0x30 0x0f <- EP1 = OUT + Start FIFO0                                                                    
+* 0x31 0xf2 <- EP2 = IN  + Start FIFO2                                                                   
+* 0x32 0xfe <- EP3 = IN + Start FIFO14                                                                    
+* 0x33 0xff <- EP4 = OUT + Start FIFO15                                                                    
+* 0x34 0x4f                                                                     
+* 0x35 0x6f                                                                     
+* 0x36 0x00                                                                     
+* 0x37 0x00                                                                     
+* 0x38 0x00                                                                     
+* 0x39 0x00                                                                     
+* 0x3a 0x00                                                                     
+* 0x3b 0x00                                                                     
+* 0x3c 0x00                                                                     
+* 0x3d 0x00                                                                     
+* 0x3e 0x00 
 
 # 0x30 mUsbEPMap EP1
 # 0x31 mUsbEPMap EP2
