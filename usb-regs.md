@@ -2,6 +2,7 @@ Assumptions made on source code:
 * looks like USB block is [FUSB200](http://www.faraday-tech.com/techDocument/FUSB200_ProductBrief_v1_2.pdf).
 * We have 15 Enddpoints and 15 FIFO buffers.
 * **FIFO0 - FIFO13, 512 Byte each? FIFO14 - FIFO15 - 64 Byte each?**
+* location of usb descriptor target_firmware/magpie_fw_dev/build/magpie_1_1/sboot/hif/usb/src/usb_table.c
 
 # 0x00 ZM_MAIN_CTRL_OFFSET
 * BIT7
