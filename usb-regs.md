@@ -473,4 +473,7 @@ LP - lo priotiry; MP - middle priority; HP - High priority;
 # 0x114 ZM_SOC_USB_TIME_CTRL_OFFSET
     set stream mode timeout critirea. the unit is 32 USB (30Mhz) clock cycles.
 
+# 0x118 ZM_SOC_USB_DMA_RESET_OFFSET
+    BIT0 - reset usb dma.
+
 # 0x1f0 ZM_CBUS_CTRL_REG
