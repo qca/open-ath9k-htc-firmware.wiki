@@ -16,3 +16,5 @@
 > since a lot of the firmware code originated from the existing HAL driver
 > that used ADF/ASF mcaros that's why it showd up
 > I mean, eventually, we can kill them all and likely should kill them all [Adrian]
+
+* Move rate controller to driver. Use minstreal.
