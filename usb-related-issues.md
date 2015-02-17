@@ -1,3 +1,5 @@
+Note: we are working in our free time to fix the bugs and extend this driver. Most changes go to new kernel and firmware versions. Please, be kind and make sure you use latest code before sending us bug report.
+
 # Unstable USB connection (ath9k_htc: USB layer deinitialized)
 We get some bug reports about unstable connections and different weird issues. Before reporting a bug, please check:
 * is it working with other (shorter?) cable? This HW seems to be picky about cable quality, so check it.
