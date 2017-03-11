@@ -1,6 +1,12 @@
 **Note**: we are working in our free time to fix the bugs and extend this driver. Most changes go to new kernel and firmware versions. Please, be kind and make sure you use latest code before sending us bug reports.
 
 # Unstable USB connection (ath9k_htc: USB layer deinitialized)
+For example:
+
+`[ 2081.341801] usb 3-1: USB disconnect, device number 89`
+
+`[ 2083.284344] ath: phy455: Failed to wakeup in 500us`
+
 We get some bug reports about unstable connections and different weird issues. Before reporting a bug, please check:
 * is it working with other (shorter?) cable? This HW seems to be picky about cable quality, so check it.
 * is it working with powered USB hub? People had issues with some specific usb controllers. Test on other HW if possible, or at least find some cheap powered usb hub.
